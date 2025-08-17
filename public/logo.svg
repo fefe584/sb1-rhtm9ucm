@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Poteau vertical -->
+  <rect x="47" y="10" width="6" height="80" fill="#B8860B" rx="3"/>
+  
+  <!-- Panneau supérieur gauche (vert foncé) -->
+  <path d="M20 25 L45 25 L50 30 L45 35 L20 35 L15 30 Z" fill="#2F4F4F"/>
+  
+  <!-- Panneau supérieur droit (vert-bleu) -->
+  <path d="M55 20 L80 20 L85 25 L80 30 L55 30 L50 25 Z" fill="#4682B4"/>
+  
+  <!-- Panneau du milieu (jaune) -->
+  <path d="M55 40 L85 40 L90 45 L85 50 L55 50 L50 45 Z" fill="#FFD700"/>
+  
+  <!-- Ombres légères -->
+  <path d="M20 35 L45 35 L50 40 L45 45 L20 45 L15 40 Z" fill="#1C3A3A" opacity="0.3"/>
+  <path d="M55 30 L80 30 L85 35 L80 40 L55 40 L50 35 Z" fill="#2F5F7F" opacity="0.3"/>
+  <path d="M55 50 L85 50 L90 55 L85 60 L55 60 L50 55 Z" fill="#E6C200" opacity="0.3"/>
+</svg>
